@@ -1,1 +1,16 @@
 name = input ("Hey,what's your name?")
+print (f"Hiii {name}! I'm Diaz, today I wanna ask you about your friends.") 
+answer2 = input ("But first, is your day going good or...? ")
+if answer2 == "good":
+    print ("I'm glad, me too!")
+else:
+    print ("I'm sorry, hope I can make it better!")
+print ("Anyway, I think gratitude is very important!")
+gratitude = input ("What are some things you like about your friends?")
+print (f"{gratitude}.")
+print ("Love that for you! ")
+moment = input ("What about a favorite sweet moment?")
+print (f"{moment}")
+print ("AWWWWWWW that's so sweet.")
+print ("Well I'm so glad we got to talk.")
+print ("Hope this made you feel gratitude for your friends!")
